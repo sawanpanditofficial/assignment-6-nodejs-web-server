@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | FreshFold Laundry Services</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="/home" class="brand">FreshFold Laundry</a>
+        <nav aria-label="Main Navigation">
+          <a href="/home">Home</a>
+          <a href="/about" class="active">About</a>
+          <a href="/services">Services</a>
+          <a href="/contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <h1>About FreshFold Laundry</h1>
+        <p>Making laundry day effortless for busy students, families, and professionals since 2022.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Our Mission</h2>
+          <p>
+            We combine modern fabric-care technology with reliable doorstep pickup and delivery
+            so you can spend more time on the things that matter most.
+          </p>
+        </article>
+        <article class="card">
+          <h2>How It Works</h2>
+          <ul class="info-list">
+            <li><strong>1. Pickup:</strong> Choose a convenient time slot.</li>
+            <li><strong>2. Clean &amp; Press:</strong> Sorted by color and fabric type.</li>
+            <li><strong>3. Delivery:</strong> Freshly folded clothes at your doorstep.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>About This Web Server</h2>
+        <p>
+          This route (<code>/about</code>) is handled by our modular Node.js router in
+          <code>routes.js</code> and read asynchronously from disk using <code>fs.promises.readFile</code>,
+          returning an HTTP <code>200 OK</code> response with the proper <code>text/html</code> header.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 FreshFold Laundry Services &mdash; Served by Node.js HTTP Server (Port 3000)</p>
+    </footer>
+  </body>
+</html>
